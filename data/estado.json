@@ -1,8 +1,12 @@
 {
   "avisado": true,
-  "ultima_revision": "2026-12-24T16:38:54.672146+00:00",
+  "ultima_revision": "2026-12-24T21:33:18.823348+00:00",
   "estado": "no disponible",
   "historial": [
+    {
+      "fecha": "2026-12-24T21:33:18.823348+00:00",
+      "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
+    },
     {
       "fecha": "2026-12-24T16:38:54.672146+00:00",
       "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
@@ -197,10 +201,6 @@
     },
     {
       "fecha": "2026-12-09T04:20:21.085982+00:00",
-      "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
-    },
-    {
-      "fecha": "2026-12-08T19:40:54.412628+00:00",
       "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
     }
   ]
