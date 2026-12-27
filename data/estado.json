@@ -1,8 +1,12 @@
 {
   "avisado": true,
-  "ultima_revision": "2026-12-26T22:38:10.144744+00:00",
+  "ultima_revision": "2026-12-27T01:54:27.200641+00:00",
   "estado": "no disponible",
   "historial": [
+    {
+      "fecha": "2026-12-27T01:54:27.200641+00:00",
+      "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
+    },
     {
       "fecha": "2026-12-26T22:38:10.144744+00:00",
       "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
@@ -198,10 +202,6 @@
     {
       "fecha": "2026-12-15T15:35:13.808179+00:00",
       "resultado": "Revisión completada (12 términos): 0 productos encontrados. El calendario aún no sale a la venta."
-    },
-    {
-      "fecha": "2026-12-14T21:24:35.532745+00:00",
-      "resultado": "¡Calendario disponible! Se encontraron 1 producto(s) en Trendy Shop. (Ya se había notificado previamente)."
     }
   ]
 }
